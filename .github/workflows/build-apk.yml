@@ -27,7 +27,9 @@ jobs:
 
       - name: Initialize Capacitor and add Android
         run: |
-          npx cap init "My App" com.example.myapp --web-dir=. || true
+          mkdir -p www
+          cp *.html www/ 2>/dev/null || true
+          npx cap init "My App" com.example.myapp --web-dir=www || true
           npx cap add android || true
           npx cap sync android
 
