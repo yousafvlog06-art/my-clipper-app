@@ -29,6 +29,9 @@ jobs:
         run: |
           mkdir -p www
           cp *.html www/ 2>/dev/null || true
+          if [ ! -f www/index.html ]; then
+            echo '<!DOCTYPE html><html><head><meta charset="utf-8"><title>App</title></head><body><h1>My Clipper App</h1></body></html>' > www/index.html
+          fi
           npx cap init "My App" com.example.myapp --web-dir=www || true
           npx cap add android || true
           npx cap sync android
