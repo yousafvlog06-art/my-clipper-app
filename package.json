@@ -1,0 +1,18 @@
+{
+  "name": "my-clipper-app",
+  "version": "1.0.0",
+  "description": "Web app wrapped with Capacitor",
+  "scripts": {
+    "cap:init": "cap init \"My Clipper App\" com.example.clipper --web-dir=.",
+    "cap:add:android": "cap add android",
+    "cap:sync": "cap sync android",
+    "build:apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
